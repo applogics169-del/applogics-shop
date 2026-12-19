@@ -1,0 +1,233 @@
+:root {
+  --pine-950: oklch(0.19 0.025 165);
+  --pine-900: oklch(0.235 0.03 165);
+  --pine-800: oklch(0.30 0.035 165);
+  --mint-400: oklch(0.84 0.13 155);
+  --paper-100: oklch(0.96 0.012 155);
+  --paper-300: oklch(0.80 0.025 155);
+  --amber-400: oklch(0.83 0.12 85);
+  --bg: var(--pine-950);
+  --panel: var(--pine-900);
+  --panel-strong: var(--pine-800);
+  --text: var(--paper-100);
+  --muted: var(--paper-300);
+  --accent: var(--mint-400);
+  --warm: var(--amber-400);
+  --line: oklch(0.43 0.035 165);
+  --button-text: oklch(0.22 0.04 165);
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body {
+  min-height: 100dvh;
+  font: 16px/1.65 "Avenir Next", "Trebuchet MS", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.17;
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+img { display: block; max-width: 100%; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 4px; }
+button, [role="button"], summary { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--warm); outline-offset: 4px; }
+::selection { color: var(--button-text); background: var(--accent); }
+
+.shell { position: relative; width: min(100% - 32px, 1180px); margin-inline: auto; }
+.mono { font-family: "Cascadia Code", "SFMono-Regular", Consolas, monospace; }
+.eyebrow { color: var(--accent); font: 700 0.78rem/1.4 "Cascadia Code", Consolas, monospace; letter-spacing: 0.08em; text-transform: uppercase; }
+.muted { color: var(--muted); }
+.section { padding-block: var(--space-8); border-top: 1px solid var(--line); }
+.section h2 { max-width: 18ch; margin-bottom: var(--space-4); font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.05; letter-spacing: -0.04em; }
+.section > .shell > p, .section-intro { max-width: 68ch; color: var(--muted); }
+
+.site-header { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid var(--line); background: color-mix(in oklch, var(--bg) 92%, transparent); backdrop-filter: blur(16px); }
+.nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.brand { min-height: 44px; display: inline-flex; align-items: center; gap: var(--space-3); color: var(--text); font-weight: 800; letter-spacing: -0.02em; }
+.brand:hover { text-decoration: none; }
+.brand-mark { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid var(--accent); border-radius: var(--radius-sm); color: var(--accent); background: var(--panel); font: 800 0.9rem/1 "Cascadia Code", Consolas, monospace; }
+.nav-links { display: flex; align-items: center; gap: var(--space-5); }
+.nav-links a { min-height: 44px; display: inline-flex; align-items: center; color: var(--muted); font-size: 0.92rem; }
+.nav-links a:hover { color: var(--text); text-decoration: none; }
+.nav-cta { padding-inline: var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-sm); }
+.menu-button { display: none; min-width: 48px; min-height: 48px; border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--text); background: var(--panel); font: 700 0.8rem "Cascadia Code", Consolas, monospace; }
+
+.hero { min-height: calc(100dvh - 72px); display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); align-items: center; gap: var(--space-7); padding-block: var(--space-7); }
+.hero-copy { max-width: 680px; }
+.hero h1 { margin-block: var(--space-4) var(--space-5); font-size: clamp(3.1rem, 8vw, 6.7rem); line-height: 0.91; letter-spacing: -0.065em; }
+.hero h1 span { display: block; color: var(--accent); }
+.hero-copy > p { max-width: 60ch; color: var(--muted); font-size: 1.08rem; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-6); }
+.button { min-height: 50px; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); padding: 12px 20px; border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--text); background: var(--panel); font-weight: 800; transition: transform 160ms ease-out, background-color 160ms ease-out, border-color 160ms ease-out; }
+.button:hover { transform: translateY(-2px); border-color: var(--accent); text-decoration: none; }
+.button:active { transform: translateY(0); }
+.button-primary { border-color: var(--accent); color: var(--button-text); background: var(--accent); }
+.button-primary:hover { background: color-mix(in oklch, var(--accent) 88%, var(--text)); }
+.button svg { width: 20px; height: 20px; }
+.hero-note { margin-top: var(--space-3); color: var(--muted); font-size: 0.85rem; }
+.phone-wrap { display: grid; place-items: center; }
+.phone { width: min(100%, 320px); padding: 10px; border: 1px solid var(--line); border-radius: 36px; background: var(--panel); box-shadow: 0 28px 80px oklch(0.08 0.02 165 / 0.55); transform: rotate(2deg); }
+.phone img { width: 100%; height: auto; border-radius: 27px; }
+.phone-caption { margin-top: var(--space-4); color: var(--muted); font-size: 0.8rem; text-align: center; }
+
+.proof { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 1px solid var(--line); }
+.proof-item { padding: var(--space-5); border-right: 1px solid var(--line); }
+.proof-item:last-child { border-right: 0; }
+.proof strong { display: block; color: var(--accent); font: 800 0.85rem/1.4 "Cascadia Code", Consolas, monospace; }
+.proof span { color: var(--muted); font-size: 0.9rem; }
+
+.feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-6); }
+.feature { padding: var(--space-5); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--panel); }
+.feature h3 { margin-bottom: var(--space-2); font-size: 1.2rem; }
+.feature p { color: var(--muted); }
+.feature .mono { display: inline-block; margin-bottom: var(--space-4); color: var(--accent); font-size: 0.8rem; }
+
+.privacy-statement { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-6); align-items: start; }
+.privacy-list { list-style: none; display: grid; gap: var(--space-3); }
+.privacy-list li { padding-left: 24px; position: relative; color: var(--muted); }
+.privacy-list li::before { content: ">"; position: absolute; left: 0; color: var(--accent); font-family: Consolas, monospace; }
+.notice { margin-top: var(--space-5); padding: var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--muted); background: var(--panel); }
+
+.steps { list-style: none; counter-reset: install; display: grid; gap: var(--space-4); margin-top: var(--space-6); }
+.steps li { counter-increment: install; display: grid; grid-template-columns: 48px 1fr; gap: var(--space-4); align-items: start; }
+.steps li::before { content: counter(install); display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--accent); border-radius: 50%; color: var(--accent); font: 800 1rem "Cascadia Code", Consolas, monospace; }
+.steps strong { display: block; margin-bottom: var(--space-1); }
+.steps p { color: var(--muted); }
+
+.release-band { display: flex; justify-content: space-between; align-items: center; gap: var(--space-5); padding: var(--space-6); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--panel); }
+.release-band h2 { margin: 0 0 var(--space-2); font-size: clamp(1.8rem, 4vw, 2.8rem); }
+.release-band p { color: var(--muted); }
+
+.faq { display: grid; gap: var(--space-3); margin-top: var(--space-6); }
+details { border-bottom: 1px solid var(--line); }
+summary { min-height: 52px; padding-block: var(--space-3); color: var(--text); font-weight: 800; }
+details p { max-width: 70ch; padding: 0 0 var(--space-4); color: var(--muted); }
+
+.site-footer { padding-block: var(--space-6); border-top: 1px solid var(--line); color: var(--muted); }
+.footer-row { display: flex; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; }
+.footer-row a { min-height: 44px; display: inline-flex; align-items: center; }
+
+.page-hero { padding-block: var(--space-8); }
+.page-hero h1 { max-width: 16ch; margin-block: var(--space-4); font-size: clamp(2.8rem, 7vw, 5.8rem); line-height: 0.95; letter-spacing: -0.055em; }
+.page-hero p { max-width: 66ch; color: var(--muted); }
+.download-panel { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: var(--space-5); padding: var(--space-6); border: 1px solid var(--accent); border-radius: var(--radius-md); background: var(--panel); }
+.download-panel h2 { margin-bottom: var(--space-2); font-size: 2rem; }
+.download-panel p { color: var(--muted); }
+.version-meta { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-block: var(--space-4); color: var(--accent); font-size: 0.82rem; }
+.checksum { margin-top: var(--space-5); overflow-wrap: anywhere; color: var(--muted); font-size: 0.78rem; }
+.changelog { display: grid; gap: var(--space-4); margin-top: var(--space-6); }
+.changelog article { padding: var(--space-5); border-left: 1px solid var(--accent); }
+.changelog h3 { margin-bottom: var(--space-2); }
+.changelog p, .changelog li { color: var(--muted); }
+.changelog ul { padding-left: 20px; }
+
+@media (max-width: 800px) {
+  .menu-button { display: inline-block; }
+  .nav { flex-wrap: wrap; padding-block: var(--space-2); }
+  .nav-links { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: 0; padding-bottom: var(--space-2); }
+  .nav-links[data-open="true"] { display: flex; }
+  .nav-links a { border-top: 1px solid var(--line); }
+  .nav-cta { justify-content: center; }
+  .hero { min-height: auto; grid-template-columns: 1fr; padding-block: var(--space-7); }
+  .hero h1 { font-size: clamp(3rem, 16vw, 5.4rem); }
+  .phone { transform: none; }
+  .privacy-statement { grid-template-columns: 1fr; }
+  .release-band, .download-panel { grid-template-columns: 1fr; display: grid; }
+  .release-band .button, .download-panel .button { width: 100%; }
+}
+
+@media (max-width: 520px) {
+  .section { padding-block: var(--space-7); }
+  .proof { grid-template-columns: 1fr; }
+  .proof-item { border-right: 0; border-bottom: 1px solid var(--line); }
+  .proof-item:last-child { border-bottom: 0; }
+  .feature-grid { grid-template-columns: 1fr; }
+  .actions { flex-direction: column; }
+  .actions .button { width: 100%; }
+  .download-panel, .release-band { padding: var(--space-5); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* APPLOGICS multi-product shop */
+[hidden] { display: none !important; }
+.shop-hero h1 { font-size: clamp(3.1rem, 6.5vw, 5.9rem); }
+.shop-ledger { padding: var(--space-6); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--panel); box-shadow: 0 28px 80px oklch(0.08 0.02 165 / 0.35); }
+.ledger-heading { padding-bottom: var(--space-4); border-bottom: 1px solid var(--line); color: var(--accent); font-weight: 800; }
+.shop-ledger dl { display: grid; }
+.shop-ledger dl > div { display: flex; justify-content: space-between; gap: var(--space-4); padding-block: var(--space-4); border-bottom: 1px solid var(--line); }
+.shop-ledger dt { color: var(--muted); }
+.shop-ledger dd { color: var(--text); font-weight: 800; text-align: right; }
+.shop-ledger > p { margin-top: var(--space-5); color: var(--muted); }
+
+.shop-controls { display: grid; grid-template-columns: minmax(240px, 2fr) repeat(3, minmax(140px, 1fr)); gap: var(--space-3); margin-top: var(--space-6); }
+.shop-controls label { display: grid; gap: var(--space-2); min-width: 0; color: var(--muted); font: 700 0.78rem/1.4 "Cascadia Code", Consolas, monospace; text-transform: uppercase; letter-spacing: 0.04em; }
+.shop-controls input, .shop-controls select { width: 100%; min-width: 0; min-height: 50px; padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--text); background: var(--panel); font: 16px/1.4 "Avenir Next", "Trebuchet MS", sans-serif; color-scheme: dark; }
+.shop-controls input::placeholder { color: var(--muted); opacity: 1; }
+.shop-controls input:hover, .shop-controls select:hover { border-color: var(--accent); }
+.catalogue-status { min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); margin-top: var(--space-4); }
+.catalogue-status p { color: var(--muted); font-size: 0.8rem; }
+.text-button { min-width: 44px; min-height: 44px; padding-inline: var(--space-3); border: 0; color: var(--accent); background: transparent; font: 700 0.85rem "Avenir Next", "Trebuchet MS", sans-serif; text-decoration: underline; text-underline-offset: 4px; }
+
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: var(--space-5); }
+.product-card { min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--panel); }
+.product-art { height: 280px; display: grid; place-items: center; overflow: hidden; border-bottom: 1px solid var(--line); background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 40px 40px; }
+.product-art img { width: 132px; height: auto; max-height: 246px; object-fit: contain; border: 5px solid var(--panel-strong); border-radius: 20px; transform: rotate(2deg); box-shadow: 0 18px 40px oklch(0.08 0.02 165 / 0.5); }
+.product-content { padding: var(--space-5); }
+.product-category { display: block; color: var(--accent); font-size: 0.72rem; line-height: 1.5; text-transform: uppercase; }
+.product-content h3 { margin-block: var(--space-2); font-size: 2rem; line-height: 1.1; letter-spacing: -0.03em; }
+.product-summary { color: var(--muted); }
+.product-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-4); list-style: none; }
+.product-tags li { padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); font-size: 0.7rem; }
+.product-footer { display: grid; gap: var(--space-4); margin-top: var(--space-5); }
+.product-price { color: var(--accent); font-size: 1.35rem; }
+.product-actions { display: grid; gap: var(--space-2); }
+.product-actions .button { width: 100%; padding-inline: 12px; font-size: 0.9rem; }
+.empty-state { padding: var(--space-7); border: 1px solid var(--line); border-radius: var(--radius-md); text-align: center; background: var(--panel); }
+.empty-state h3 { margin-bottom: var(--space-2); font-size: 1.6rem; }
+.empty-state p { margin-inline: auto; max-width: 55ch; color: var(--muted); }
+.empty-state .button { margin-top: var(--space-5); }
+.shop-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+@media (max-width: 1000px) {
+  .shop-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 800px) {
+  .shop-hero h1 { font-size: clamp(3rem, 12vw, 5rem); }
+  .shop-steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .shop-controls { grid-template-columns: 1fr; }
+  .shop-ledger { padding: var(--space-5); }
+  .shop-ledger dl > div { display: grid; gap: var(--space-1); }
+  .shop-ledger dd { text-align: left; }
+  .product-grid { grid-template-columns: 1fr; }
+  .product-art { height: 250px; }
+  .empty-state { padding: var(--space-5); }
+}

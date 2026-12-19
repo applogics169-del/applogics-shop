@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The APPLOGICS software shop: original Android apps, free downloads, upgrades, and paid releases through itch.io.">
+  <meta name="theme-color" content="#101b15">
+  <title>APPLOGICS — Original apps. Straightforward software.</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body id="top" data-store="true">
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="brand" href="./index.html#top" aria-label="APPLOGICS shop home"><span class="brand-mark">&gt;_</span>APPLOGICS</a>
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="nav-links">MENU</button>
+      <div class="nav-links" id="nav-links" data-nav-links data-open="false">
+        <a href="#shop">Shop</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="./updates/">TuxDeck updates</a>
+        <a href="#shop-faq">FAQ</a>
+        <a class="nav-cta" href="#shop">Browse apps</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="shell hero shop-hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Independent software · Direct from the maker</div>
+        <h1>Original apps.<span>Straightforward software.</span></h1>
+        <p>A home for every APPLOGICS app and upgrade. Download free releases directly, or follow a real itch.io checkout link when a paid product becomes available.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#shop">Browse the shop</a>
+          <a class="button" href="./updates/">Latest TuxDeck update</a>
+        </div>
+        <p class="hero-note mono">FREE + PAID PRODUCTS / ANDROID / NO SHOP ACCOUNT REQUIRED</p>
+      </div>
+      <div class="shop-ledger" aria-label="How the APPLOGICS shop works">
+        <div class="ledger-heading mono">&gt;_ STORE MANIFEST</div>
+        <dl>
+          <div><dt>Launch catalogue</dt><dd>01 product</dd></div>
+          <div><dt>Free releases</dt><dd>Direct download</dd></div>
+          <div><dt>Paid releases</dt><dd>itch.io checkout</dd></div>
+          <div><dt>Updates</dt><dd>Product release pages</dd></div>
+          <div><dt>Store tracking</dt><dd>None added</dd></div>
+        </dl>
+        <p>New apps and upgrades join the same catalogue as they are finished—no separate website needed for each one.</p>
+      </div>
+    </div>
+
+    <div class="shell proof" aria-label="Store summary">
+      <div class="proof-item"><strong>FREE MEANS DIRECT</strong><span>Free products download here.</span></div>
+      <div class="proof-item"><strong>PAID MEANS REAL CHECKOUT</strong><span>Purchases open the product's itch.io page.</span></div>
+      <div class="proof-item"><strong>ONE CATALOGUE</strong><span>Apps, upgrades, versions, and release notes.</span></div>
+    </div>
+
+    <section class="section" id="shop">
+      <div class="shell">
+        <div class="eyebrow">The APPLOGICS catalogue</div>
+        <h2>Find your next tool.</h2>
+        <p class="section-intro">Browse everything currently released. Search by name or feature, filter by category and price, and open a product's release page for installation details.</p>
+
+        <div class="shop-controls" aria-label="Catalogue filters">
+          <label class="search-field"><span>Search the shop</span><input id="shop-search" type="search" placeholder="Try TuxDeck, maps, or launcher" autocomplete="off"></label>
+          <label><span>Category</span><select id="shop-category"><option value="all">All categories</option></select></label>
+          <label><span>Price</span><select id="shop-price"><option value="all">Free + paid</option><option value="free">Free</option><option value="paid">Paid</option></select></label>
+          <label><span>Sort by</span><select id="shop-sort"><option value="featured">Featured</option><option value="name">Name A–Z</option><option value="price-low">Price: low to high</option></select></label>
+        </div>
+        <div class="catalogue-status"><p id="shop-status" class="mono" aria-live="polite">LOADING CATALOGUE…</p><button class="text-button" id="shop-reset" type="button" hidden>Reset filters</button></div>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="empty-state" id="shop-empty" hidden><h3>No products match.</h3><p>Try a different search or reset the filters to see the full catalogue.</p><button class="button" id="empty-reset" type="button">Show all products</button></div>
+        <noscript><div class="notice">JavaScript is needed for shop search and filters. You can still <a href="./updates/">open TuxDeck's release page</a> or <a href="./downloads/TuxDeck-alpha-0.2.0-alpha.7.apk" download>download the free alpha</a>.</div></noscript>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="shell">
+        <div class="eyebrow">A real shop without an expensive storefront</div>
+        <h2>Simple for you. Clear for buyers.</h2>
+        <div class="feature-grid shop-steps">
+          <article class="feature"><span class="mono">01 / ADD A PRODUCT</span><h3>Each app gets a catalogue entry</h3><p>Name, screenshots, description, category, version, price, and platform live in one product list. New apps and upgrades can be added without rebuilding the whole website.</p></article>
+          <article class="feature"><span class="mono">02 / FREE OR PAID</span><h3>The right button for each release</h3><p>Free products show a direct download button. Paid products show an itch.io purchase button only when a real checkout URL has been supplied.</p></article>
+          <article class="feature"><span class="mono">03 / DELIVERY + UPDATES</span><h3>Customers know where to return</h3><p>Release pages carry versions, checksums, installation instructions, and update notes. Paid files and payment processing can remain on itch.io.</p></article>
+          <article class="feature"><span class="mono">04 / NO INVENTED INVENTORY</span><h3>Only finished products are listed</h3><p>The shop does not display fake apps, made-up prices, or unavailable purchase links. A product goes live when its files and destination are ready.</p></article>
+        </div>
+        <div class="notice"><strong>Payment boundary:</strong> GitHub Pages hosts this catalogue but does not process card payments or provide private customer downloads. itch.io handles those parts for paid products. TuxDeck itself remains offline and has no built-in store or updater.</div>
+      </div>
+    </section>
+
+    <section class="section" id="shop-faq">
+      <div class="shell">
+        <div class="eyebrow">Shopping questions</div>
+        <h2>Before you download or buy.</h2>
+        <div class="faq">
+          <details><summary>Can this shop hold more than TuxDeck?</summary><p>Yes. It is a multi-product catalogue. Each finished app or upgrade can have its own category, price, images, description, release page, and download or purchase destination.</p></details>
+          <details><summary>Where do card payments happen?</summary><p>Paid product buttons open that product's real itch.io page. itch.io provides checkout and paid-file delivery; this static catalogue never collects card details.</p></details>
+          <details><summary>Are free downloads paid upgrades?</summary><p>No. Free products are labelled “Free” and download directly. Any paid product or upgrade is separately labelled with its own price and checkout link. Nothing here automatically charges you.</p></details>
+          <details><summary>Does installing an app replace Android?</summary><p>No. APPLOGICS Android apps install as ordinary applications. TuxDeck can be chosen as your Home launcher, but it does not flash or replace the Android operating system.</p></details>
+          <details><summary>Why is there only one product now?</summary><p>TuxDeck is the first released APPLOGICS product. Empty placeholder apps are intentionally not shown; the catalogue grows when another real app or upgrade is ready.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-row"><span>APPLOGICS · Original apps. Straightforward software.</span><span class="mono">APPS / UPGRADES / RELEASES</span><a href="https://github.com/applogics169-del" rel="noopener">GitHub / applogics169-del</a></div>
+  </footer>
+</body>
+</html>

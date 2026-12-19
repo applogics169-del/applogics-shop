@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download TuxDeck Android launcher alpha releases, read release notes, and verify APK checksums.">
+  <meta name="theme-color" content="#101b15">
+  <title>TuxDeck updates — Alpha releases and checksums</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module" src="../src/main.js"></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="brand" href="../index.html#top" aria-label="TuxDeck home"><span class="brand-mark">&gt;_</span>TuxDeck</a>
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="nav-links">MENU</button>
+      <div class="nav-links" id="nav-links" data-nav-links data-open="false">
+        <a href="../index.html#shop">Shop</a>
+        <a href="../index.html#how-it-works">How it works</a>
+        <a href="./" aria-current="page">TuxDeck updates</a>
+        <a href="../index.html#shop-faq">FAQ</a>
+        <a class="nav-cta" href="#download">Download</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="shell page-hero">
+      <div class="eyebrow">Manual updates · No background polling</div>
+      <h1>Choose when to update.</h1>
+      <p>TuxDeck has no Internet permission, so this website is opened and downloaded by your separate browser—not by the launcher. There is no automatic update checker, overnight polling, or hidden installation.</p>
+    </section>
+
+    <section class="section" id="download">
+      <div class="shell">
+        <div class="download-panel">
+          <div>
+            <div class="eyebrow">Current evaluation release</div>
+            <h2>TuxDeck 0.2.0-alpha.7</h2>
+            <p>Generic public test package. No personalized maps, update bundles, source code, or location data are included.</p>
+            <div class="version-meta mono"><span>VERSION CODE 8</span><span>ANDROID 8.0+</span><span>FREE ALPHA</span></div>
+          </div>
+          <a class="button button-primary" href="../downloads/TuxDeck-alpha-0.2.0-alpha.7.apk" download>Download alpha.7 APK</a>
+        </div>
+        <p class="checksum mono"><strong>SHA-256</strong><br>9df2ac9fac318a8321f3d3063860b39d5d4ca02565579c8e196fb7237396987b</p>
+        <div class="notice"><strong>Testing notice:</strong> this package is debug/test-signed for evaluation. It is not presented as a production-signed stable release. Back up your local TuxDeck content before important updates.</div>
+      </div>
+    </section>
+
+    <section class="section" id="changes">
+      <div class="shell">
+        <div class="eyebrow">Release notes</div>
+        <h2>What changed in alpha.7.</h2>
+        <div class="changelog">
+          <article>
+            <h3>Five workspaces and clearer home controls</h3>
+            <ul>
+              <li>Added workspaces 01 through 05, with SET HOME moved onto its own row.</li>
+              <li>Improved font sizing so the TuxDeck and tux@android titles remain fully visible.</li>
+              <li>Added five-workspace gesture wrapping and retained alpha.6 gesture diagnostics.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Verification scope</h3>
+            <p>Emulator checks covered workspace navigation, wrapping, workspace-05 pin persistence, and clean titles at 130% font size. Individual phone behavior can still vary; physical-device results are reported separately by testers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="update">
+      <div class="shell">
+        <div class="eyebrow">Update an existing installation</div>
+        <h2>Install over it. Keep your data.</h2>
+        <ol class="steps">
+          <li><div><strong>Export a manual backup first</strong><p>Use TuxDeck’s backup feature and keep the exported file somewhere safe. Manual backups are unencrypted.</p></div></li>
+          <li><div><strong>Download this generic APK</strong><p>Your browser handles the download. Check the SHA-256 value above if you want to verify the file.</p></div></li>
+          <li><div><strong>Tap the APK and choose Update</strong><p>Install over the existing TuxDeck package. Do not uninstall first, because uninstalling can remove its local app data.</p></div></li>
+          <li><div><strong>Open TuxDeck and check your setup</strong><p>Confirm your notes, pins, theme, workspaces, and imported maps. Android may ask you to choose your Home app again.</p></div></li>
+        </ol>
+        <p class="section-intro">Only generic application updates are published here. Personal map packages and individually prepared tester bundles are never part of this public download.</p>
+        <div class="actions"><a class="button" href="../index.html#shop-faq">Read shop questions</a><a class="button" href="../index.html#top">Back to APPLOGICS shop</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-row"><span>TuxDeck · Linux soul. Android hardware.</span><span class="mono">MANUAL UPDATES / USER CONTROL</span><a href="https://github.com/applogics169-del" rel="noopener">GitHub / applogics169-del</a></div>
+  </footer>
+</body>
+</html>

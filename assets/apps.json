@@ -1,0 +1,22 @@
+[
+  {
+    "id": "tuxdeck",
+    "name": "TuxDeck",
+    "kind": "Android launcher + local tools",
+    "category": "Personalization",
+    "platform": "Android 8.0+",
+    "version": "0.2.0-alpha.7",
+    "availability": "free",
+    "price": 0,
+    "currency": "USD",
+    "priceLabel": "Free alpha",
+    "summary": "A Linux-inspired Android home screen with five workspaces, offline maps, notes, tasks, themes, and a private browser launch centre.",
+    "image": "./assets/tuxdeck-home.png",
+    "imageAlt": "TuxDeck alpha.7 home screen on an Android phone",
+    "downloadUrl": "./downloads/TuxDeck-alpha-0.2.0-alpha.7.apk",
+    "detailsUrl": "./updates/",
+    "storeUrl": null,
+    "tags": ["launcher", "linux", "offline", "maps", "notes", "privacy"],
+    "featuredOrder": 1
+  }
+]

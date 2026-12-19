@@ -1,0 +1,45 @@
+# APPLOGICS public software shop
+
+A multi-product, static shop for original APPLOGICS apps and upgrades. TuxDeck is the first catalogue product. Free files download directly; paid products link to their real itch.io product pages for checkout and paid-file delivery.
+
+> **Important:** the included TuxDeck `0.2.0-alpha.7` APK is debug/test-signed for evaluation. Do not describe it as a production-signed stable release. Set up production signing and distribute a production-signed upgrade path before announcing a stable public release.
+
+## What is included
+
+- A data-driven product catalogue with search, category and price filters, and sorting.
+- Separate free-download and paid-purchase actions. A paid product shows a Buy button only when its real `storeUrl` is supplied.
+- TuxDeck's generic evaluation APK, release notes, installation instructions, and SHA-256 checksum.
+- No personal maps, Android source, tester-specific bundles, location information, analytics, payment collection, or credentials.
+
+## Add an app or upgrade
+
+1. Add its public screenshot and generic free APK, if applicable, under `assets/` or `downloads/`.
+2. Add a product object to `assets/apps.json`. Copy the TuxDeck entry and replace its values. Use a unique `id`; set `availability` to `free` or `paid`.
+3. For a free product, provide `downloadUrl`. For a paid product, set `storeUrl` to its **real itch.io product URL** and use `priceLabel` such as `$9.99 USD`. Never invent a checkout link.
+4. Provide a real `detailsUrl` with installation and release information. Add a new release page when needed.
+5. Test search, filters, the product image, and its download or purchase button before publishing.
+
+The browser reads the product list at runtime, so adding a product does not require a framework or database. GitHub Pages hosts the catalogue only; itch.io handles paid checkout and customer file delivery.
+
+## Upload with GitHub Pages
+
+1. Sign in to GitHub as `applogics169-del` and create a **public** repository named `applogics-shop`. (The repository can be renamed later; the public shop name shown to visitors is **APPLOGICS**.) Do not upload private source, credentials, personal maps, location details, or tester-specific bundles.
+2. Upload the **contents** of this folder to the repository root: `index.html`, `updates/`, `assets/`, `src/`, `downloads/`, `.nojekyll`, and this README. `package.json` may be included for local previewing, but GitHub Pages does not need Node or a build command.
+3. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and `/ (root)`, then save.
+4. Wait for GitHub's Pages deployment to finish, then open the address GitHub displays. For a public repository named `applogics-shop`, the expected project address is `https://applogics169-del.github.io/applogics-shop/`; verify the actual address in repository settings rather than assuming deployment succeeded.
+5. Test the catalogue, search, filters, Updates page, mobile menu, and APK download. Compare the downloaded APK's SHA-256 with the value shown on the Updates page.
+
+## Local preview
+
+With Node.js installed:
+
+```sh
+npm install
+npm run dev
+```
+
+The development script accepts Vite's normal `--port` and `--host` arguments. Stop the temporary server after testing.
+
+## Release updates
+
+Replace the relevant APK under `downloads/`, update its product metadata and release page with the new version and SHA-256, and add concise release notes. Keep download paths relative so they work under the repository's `/applogics-shop/` path. Do not add an update checker or Internet permission to TuxDeck.
