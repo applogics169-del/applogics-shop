@@ -43,8 +43,9 @@ if (document.body.dataset.store === "true") {
     const image = element("img");
     image.src = product.image;
     image.alt = product.imageAlt;
-    image.width = 1080;
-    image.height = 2400;
+    image.width = product.imageWidth ?? 1080;
+    image.height = product.imageHeight ?? 2400;
+    if (product.imageClass) image.classList.add(product.imageClass);
     image.loading = "lazy";
     art.append(image);
     const content = element("div", "product-content");
@@ -64,7 +65,11 @@ if (document.body.dataset.store === "true") {
     const details = element("a", "button", "Details + updates");
     details.href = product.detailsUrl;
     actions.append(details);
-    if (product.availability === "free" && product.downloadUrl) {
+    if (product.demoUrl) {
+      const demo = element("a", "button button-primary", product.actionLabel ?? "Try free demo");
+      demo.href = product.demoUrl;
+      actions.append(demo);
+    } else if (product.availability === "free" && product.downloadUrl) {
       const download = element("a", "button button-primary", "Download free");
       download.href = product.downloadUrl;
       download.setAttribute("download", "");

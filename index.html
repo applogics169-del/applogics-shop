@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The APPLOGICS software shop: original Android apps, free downloads, upgrades, and paid releases through itch.io.">
+  <meta name="description" content="The APPLOGICS software shop: original Android and web apps, working demos, free downloads, upgrades, and paid releases through itch.io.">
   <meta name="theme-color" content="#101b15">
   <title>APPLOGICS — Original apps. Straightforward software.</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
@@ -19,6 +19,7 @@
         <a href="#shop">Shop</a>
         <a href="#how-it-works">How it works</a>
         <a href="./updates/">TuxDeck updates</a>
+        <a href="./diabetesguide-updates/">DiabetesGuide demo</a>
         <a href="#shop-faq">FAQ</a>
         <a class="nav-cta" href="#shop">Browse apps</a>
       </div>
@@ -30,17 +31,17 @@
       <div class="hero-copy">
         <div class="eyebrow">Independent software · Direct from the maker</div>
         <h1>Original apps.<span>Straightforward software.</span></h1>
-        <p>A home for every APPLOGICS app and upgrade. Download free releases directly, or follow a real itch.io checkout link when a paid product becomes available.</p>
+        <p>A home for every APPLOGICS app and upgrade. Try browser demos, download free releases directly, or follow a real itch.io checkout link when a paid product becomes available.</p>
         <div class="actions">
           <a class="button button-primary" href="#shop">Browse the shop</a>
           <a class="button" href="./updates/">Latest TuxDeck update</a>
         </div>
-        <p class="hero-note mono">FREE + PAID PRODUCTS / ANDROID / NO SHOP ACCOUNT REQUIRED</p>
+        <p class="hero-note mono">FREE DEMOS + DOWNLOADS / ANDROID + WEB / NO SHOP ACCOUNT REQUIRED</p>
       </div>
       <div class="shop-ledger" aria-label="How the APPLOGICS shop works">
         <div class="ledger-heading mono">&gt;_ STORE MANIFEST</div>
         <dl>
-          <div><dt>Launch catalogue</dt><dd>01 product</dd></div>
+          <div><dt>Launch catalogue</dt><dd>02 products</dd></div>
           <div><dt>Free releases</dt><dd>Direct download</dd></div>
           <div><dt>Paid releases</dt><dd>itch.io checkout</dd></div>
           <div><dt>Updates</dt><dd>Product release pages</dd></div>
@@ -51,7 +52,7 @@
     </div>
 
     <div class="shell proof" aria-label="Store summary">
-      <div class="proof-item"><strong>FREE MEANS DIRECT</strong><span>Free products download here.</span></div>
+      <div class="proof-item"><strong>FREE MEANS DIRECT</strong><span>Free products download or open here.</span></div>
       <div class="proof-item"><strong>PAID MEANS REAL CHECKOUT</strong><span>Purchases open the product's itch.io page.</span></div>
       <div class="proof-item"><strong>ONE CATALOGUE</strong><span>Apps, upgrades, versions, and release notes.</span></div>
     </div>
@@ -63,7 +64,7 @@
         <p class="section-intro">Browse everything currently released. Search by name or feature, filter by category and price, and open a product's release page for installation details.</p>
 
         <div class="shop-controls" aria-label="Catalogue filters">
-          <label class="search-field"><span>Search the shop</span><input id="shop-search" type="search" placeholder="Try TuxDeck, maps, or launcher" autocomplete="off"></label>
+          <label class="search-field"><span>Search the shop</span><input id="shop-search" type="search" placeholder="Try TuxDeck, DiabetesGuide, or meals" autocomplete="off"></label>
           <label><span>Category</span><select id="shop-category"><option value="all">All categories</option></select></label>
           <label><span>Price</span><select id="shop-price"><option value="all">Free + paid</option><option value="free">Free</option><option value="paid">Paid</option></select></label>
           <label><span>Sort by</span><select id="shop-sort"><option value="featured">Featured</option><option value="name">Name A–Z</option><option value="price-low">Price: low to high</option></select></label>
@@ -71,7 +72,7 @@
         <div class="catalogue-status"><p id="shop-status" class="mono" aria-live="polite">LOADING CATALOGUE…</p><button class="text-button" id="shop-reset" type="button" hidden>Reset filters</button></div>
         <div class="product-grid" id="product-grid"></div>
         <div class="empty-state" id="shop-empty" hidden><h3>No products match.</h3><p>Try a different search or reset the filters to see the full catalogue.</p><button class="button" id="empty-reset" type="button">Show all products</button></div>
-        <noscript><div class="notice">JavaScript is needed for shop search and filters. You can still <a href="./updates/">open TuxDeck's release page</a> or <a href="./downloads/TuxDeck-alpha-0.2.0-alpha.7.apk" download>download the free alpha</a>.</div></noscript>
+        <noscript><div class="notice">JavaScript is needed for shop search and filters. You can still <a href="./updates/">open TuxDeck's release page</a>, <a href="./diabetesguide-updates/">read about the DiabetesGuide demo</a> or <a href="./diabetesguide/">try DiabetesGuide</a>.</div></noscript>
       </div>
     </section>
 
@@ -81,7 +82,7 @@
         <h2>Simple for you. Clear for buyers.</h2>
         <div class="feature-grid shop-steps">
           <article class="feature"><span class="mono">01 / ADD A PRODUCT</span><h3>Each app gets a catalogue entry</h3><p>Name, screenshots, description, category, version, price, and platform live in one product list. New apps and upgrades can be added without rebuilding the whole website.</p></article>
-          <article class="feature"><span class="mono">02 / FREE OR PAID</span><h3>The right button for each release</h3><p>Free products show a direct download button. Paid products show an itch.io purchase button only when a real checkout URL has been supplied.</p></article>
+          <article class="feature"><span class="mono">02 / FREE OR PAID</span><h3>The right button for each release</h3><p>Free products show a direct download or working demo button. Paid products show an itch.io purchase button only when a real checkout URL has been supplied.</p></article>
           <article class="feature"><span class="mono">03 / DELIVERY + UPDATES</span><h3>Customers know where to return</h3><p>Release pages carry versions, checksums, installation instructions, and update notes. Paid files and payment processing can remain on itch.io.</p></article>
           <article class="feature"><span class="mono">04 / NO INVENTED INVENTORY</span><h3>Only finished products are listed</h3><p>The shop does not display fake apps, made-up prices, or unavailable purchase links. A product goes live when its files and destination are ready.</p></article>
         </div>
@@ -98,7 +99,7 @@
           <details><summary>Where do card payments happen?</summary><p>Paid product buttons open that product's real itch.io page. itch.io provides checkout and paid-file delivery; this static catalogue never collects card details.</p></details>
           <details><summary>Are free downloads paid upgrades?</summary><p>No. Free products are labelled “Free” and download directly. Any paid product or upgrade is separately labelled with its own price and checkout link. Nothing here automatically charges you.</p></details>
           <details><summary>Does installing an app replace Android?</summary><p>No. APPLOGICS Android apps install as ordinary applications. TuxDeck can be chosen as your Home launcher, but it does not flash or replace the Android operating system.</p></details>
-          <details><summary>Why is there only one product now?</summary><p>TuxDeck is the first released APPLOGICS product. Empty placeholder apps are intentionally not shown; the catalogue grows when another real app or upgrade is ready.</p></details>
+          <details><summary>Is DiabetesGuide ready for medical use?</summary><p>The working demo is available for software testing and feedback. It uses a sample account and keeps entries in your browser. Its machine-assisted translations still need native-language and qualified clinical review; the demo does not replace professional medical advice or emergency care.</p></details>
         </div>
       </div>
     </section>

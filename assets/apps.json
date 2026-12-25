@@ -18,5 +18,28 @@
     "storeUrl": null,
     "tags": ["launcher", "linux", "offline", "maps", "notes", "privacy"],
     "featuredOrder": 1
+  },
+  {
+    "id": "diabetesguide",
+    "name": "DiabetesGuide",
+    "kind": "Type 2 diabetes companion",
+    "category": "Health",
+    "platform": "Web · desktop + mobile",
+    "version": "v1.15.0 demo",
+    "availability": "free",
+    "price": 0,
+    "currency": "USD",
+    "priceLabel": "Free demo",
+    "summary": "Everyday Type 2 diabetes education, glucose tracking, meal planning, recipes and care tools, with eight updated European languages.",
+    "image": "./assets/diabetesguide-dashboard.webp",
+    "imageAlt": "DiabetesGuide dashboard shown in French with tracking, meal planning and education modules",
+    "imageWidth": 1440,
+    "imageHeight": 1000,
+    "imageClass": "product-art-wide",
+    "demoUrl": "./diabetesguide/",
+    "detailsUrl": "./diabetesguide-updates/",
+    "storeUrl": null,
+    "tags": ["diabetes", "glucose", "meals", "recipes", "multilingual"],
+    "featuredOrder": 2
   }
 ]

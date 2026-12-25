@@ -7,24 +7,25 @@ A multi-product, static shop for original APPLOGICS apps and upgrades. TuxDeck i
 ## What is included
 
 - A data-driven product catalogue with search, category and price filters, and sorting.
-- Separate free-download and paid-purchase actions. A paid product shows a Buy button only when its real `storeUrl` is supplied.
+- Separate browser-demo, free-download and paid-purchase actions. A paid product shows a Buy button only when its real `storeUrl` is supplied.
 - TuxDeck's generic evaluation APK, release notes, installation instructions, and SHA-256 checksum.
+- DiabetesGuide's self-contained web demo under `diabetesguide/`, plus its tester guide under `diabetesguide-updates/`. The demo uses browser-local sample data and is explicitly marked as requiring native-language and clinical review.
 - No personal maps, Android source, tester-specific bundles, location information, analytics, payment collection, or credentials.
 
 ## Add an app or upgrade
 
 1. Add its public screenshot and generic free APK, if applicable, under `assets/` or `downloads/`.
 2. Add a product object to `assets/apps.json`. Copy the TuxDeck entry and replace its values. Use a unique `id`; set `availability` to `free` or `paid`.
-3. For a free product, provide `downloadUrl`. For a paid product, set `storeUrl` to its **real itch.io product URL** and use `priceLabel` such as `$9.99 USD`. Never invent a checkout link.
-4. Provide a real `detailsUrl` with installation and release information. Add a new release page when needed.
-5. Test search, filters, the product image, and its download or purchase button before publishing.
+3. For a browser demo, provide `demoUrl` and an optional `actionLabel`. For a downloadable free product, provide `downloadUrl`. For a paid product, set `storeUrl` to its **real itch.io product URL** and use `priceLabel` such as `$9.99 USD`. Never invent a checkout link.
+4. Provide a real `detailsUrl` with installation or tester instructions and release information. Add a new release page when needed.
+5. Test search, filters, the product image, and its demo, download or purchase button before publishing.
 
 The browser reads the product list at runtime, so adding a product does not require a framework or database. GitHub Pages hosts the catalogue only; itch.io handles paid checkout and customer file delivery.
 
 ## Upload with GitHub Pages
 
 1. Sign in to GitHub as `applogics169-del` and create a **public** repository named `applogics-shop`. (The repository can be renamed later; the public shop name shown to visitors is **APPLOGICS**.) Do not upload private source, credentials, personal maps, location details, or tester-specific bundles.
-2. Upload the **contents** of this folder to the repository root: `index.html`, `updates/`, `assets/`, `src/`, `downloads/`, `.nojekyll`, and this README. `package.json` may be included for local previewing, but GitHub Pages does not need Node or a build command.
+2. Upload the **contents** of this folder to the repository root: `index.html`, `updates/`, `diabetesguide/`, `diabetesguide-updates/`, `assets/`, `src/`, `downloads/`, `.nojekyll`, and this README. `package.json` may be included for local previewing, but GitHub Pages does not need Node or a build command.
 3. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and `/ (root)`, then save.
 4. Wait for GitHub's Pages deployment to finish, then open the address GitHub displays. For a public repository named `applogics-shop`, the expected project address is `https://applogics169-del.github.io/applogics-shop/`; verify the actual address in repository settings rather than assuming deployment succeeded.
 5. Test the catalogue, search, filters, Updates page, mobile menu, and APK download. Compare the downloaded APK's SHA-256 with the value shown on the Updates page.

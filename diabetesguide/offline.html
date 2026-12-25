@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offline - DiabetesGuide</title>
+    <style>
+      body {
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        margin: 0;
+        background: #f5f7f5;
+        color: #1a2e1a;
+      }
+      .dark body {
+        background: #1a2e1a;
+        color: #e8f0e8;
+      }
+      .container {
+        text-align: center;
+        padding: 2rem;
+        max-width: 400px;
+      }
+      .icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin: 0 0 0.75rem;
+      }
+      p {
+        font-size: 1rem;
+        opacity: 0.7;
+        margin: 0 0 1.5rem;
+        line-height: 1.5;
+      }
+      button {
+        background: #2d6a4f;
+        color: #fff;
+        border: none;
+        padding: 0.75rem 1.5rem;
+        border-radius: 0.75rem;
+        font-size: 0.95rem;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: inherit;
+        transition: background 0.2s;
+      }
+      button:hover {
+        background: #236b44;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #1a2e1a;
+          color: #e8f0e8;
+        }
+        button {
+          background: #3b9b6b;
+        }
+        button:hover {
+          background: #2d8a5a;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="icon">📡</div>
+      <h1>You're offline</h1>
+      <p>DiabetesGuide needs an internet connection to load your personalised content. Please check your connection and try again.</p>
+      <button onclick="window.location.reload()">Try again</button>
+    </div>
+  </body>
+</html>

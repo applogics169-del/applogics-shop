@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>DiabetesGuide — Type 2 Diabetes Companion</title>
+    <meta name="description" content="Clear Type 2 diabetes education, blood-glucose tracking, local food ideas, recipes and everyday planning tools." />
+    <meta name="author" content="DiabetesGuide" />
+    <link rel="icon" type="image/png" href="./icon/icon-192.png" />
+
+    <meta property="og:title" content="DiabetesGuide — Type 2 Diabetes Companion" />
+    <meta property="og:description" content="Learn, track and plan with practical Type 2 diabetes information and everyday tools." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+
+    <!-- PWA Configuration -->
+    <link rel="manifest" href="./site.webmanifest" />
+    <meta name="theme-color" content="#2d6a4f" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="DiabetesGuide" />
+    <link rel="apple-touch-icon" href="./icon/icon-192.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Geist+Mono:wght@100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+      crossorigin
+    />
+
+    <!-- Apply theme and text-size preferences before the app loads to avoid a flash of unstyled content. -->
+    <script>
+      try {
+        let theme = localStorage.getItem("theme");
+        if (theme === "system" || !theme) {
+          let prefersDark = window.matchMedia(
+            "(prefers-color-scheme: dark)",
+          ).matches;
+          theme = prefersDark ? "dark" : "light";
+        }
+        document.documentElement.classList.add(theme);
+
+        const textSize = localStorage.getItem("diabetesguide-text-size");
+        if (textSize === "large" || textSize === "extra-large") {
+          document.documentElement.dataset.textSize = textSize;
+        }
+      } catch (e) {}
+    </script>
+
+    <script type="module" crossorigin src="./assets/index-DmVRoo-X.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DLTwkXLE.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
