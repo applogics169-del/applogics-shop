@@ -1,5 +1,29 @@
 [
   {
+    "id": "lifepilot",
+    "name": "LifePilot",
+    "kind": "Personal admin companion",
+    "category": "Productivity",
+    "platform": "Web · desktop + mobile",
+    "version": "v1.0.0 Beta",
+    "availability": "free",
+    "price": 0,
+    "currency": "USD",
+    "priceLabel": "Free Basic · Beta",
+    "summary": "A colourful, private command centre for plans, subscriptions, bills and document renewals, with secure accounts and cloud sync.",
+    "image": "./assets/lifepilot-dashboard.jpg",
+    "imageAlt": "LifePilot Beta dashboard with a weekly activity chart, planner, savings and document insights in a sample workspace",
+    "imageWidth": 1440,
+    "imageHeight": 1100,
+    "imageClass": "product-art-wide",
+    "demoUrl": "./lifepilot/",
+    "actionLabel": "Open LifePilot Beta",
+    "detailsUrl": "./lifepilot-updates/",
+    "storeUrl": null,
+    "tags": ["planner", "subscriptions", "privacy", "cloud", "documents", "productivity"],
+    "featuredOrder": 1
+  },
+  {
     "id": "tuxdeck",
     "name": "TuxDeck",
     "kind": "Android launcher + local tools",
@@ -17,7 +41,7 @@
     "detailsUrl": "./updates/",
     "storeUrl": null,
     "tags": ["launcher", "linux", "offline", "maps", "notes", "privacy"],
-    "featuredOrder": 1
+    "featuredOrder": 2
   },
   {
     "id": "diabetesguide",
@@ -41,6 +65,6 @@
     "detailsUrl": "./diabetesguide-updates/",
     "storeUrl": null,
     "tags": ["diabetes", "glucose", "meals", "recipes", "multilingual"],
-    "featuredOrder": 2
+    "featuredOrder": 3
   }
 ]

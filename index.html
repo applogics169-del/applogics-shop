@@ -18,6 +18,7 @@
       <div class="nav-links" id="nav-links" data-nav-links data-open="false">
         <a href="#shop">Shop</a>
         <a href="#how-it-works">How it works</a>
+        <a href="./lifepilot-updates/">LifePilot Beta</a>
         <a href="./updates/">TuxDeck updates</a>
         <a href="./diabetesguide-updates/">DiabetesGuide demo</a>
         <a href="#shop-faq">FAQ</a>
@@ -41,7 +42,7 @@
       <div class="shop-ledger" aria-label="How the APPLOGICS shop works">
         <div class="ledger-heading mono">&gt;_ STORE MANIFEST</div>
         <dl>
-          <div><dt>Launch catalogue</dt><dd>02 products</dd></div>
+          <div><dt>Launch catalogue</dt><dd>03 products</dd></div>
           <div><dt>Free releases</dt><dd>Direct download</dd></div>
           <div><dt>Paid releases</dt><dd>itch.io checkout</dd></div>
           <div><dt>Updates</dt><dd>Product release pages</dd></div>
@@ -64,7 +65,7 @@
         <p class="section-intro">Browse everything currently released. Search by name or feature, filter by category and price, and open a product's release page for installation details.</p>
 
         <div class="shop-controls" aria-label="Catalogue filters">
-          <label class="search-field"><span>Search the shop</span><input id="shop-search" type="search" placeholder="Try TuxDeck, DiabetesGuide, or meals" autocomplete="off"></label>
+          <label class="search-field"><span>Search the shop</span><input id="shop-search" type="search" placeholder="Try LifePilot, subscriptions, or TuxDeck" autocomplete="off"></label>
           <label><span>Category</span><select id="shop-category"><option value="all">All categories</option></select></label>
           <label><span>Price</span><select id="shop-price"><option value="all">Free + paid</option><option value="free">Free</option><option value="paid">Paid</option></select></label>
           <label><span>Sort by</span><select id="shop-sort"><option value="featured">Featured</option><option value="name">Name A–Z</option><option value="price-low">Price: low to high</option></select></label>
@@ -72,7 +73,7 @@
         <div class="catalogue-status"><p id="shop-status" class="mono" aria-live="polite">LOADING CATALOGUE…</p><button class="text-button" id="shop-reset" type="button" hidden>Reset filters</button></div>
         <div class="product-grid" id="product-grid"></div>
         <div class="empty-state" id="shop-empty" hidden><h3>No products match.</h3><p>Try a different search or reset the filters to see the full catalogue.</p><button class="button" id="empty-reset" type="button">Show all products</button></div>
-        <noscript><div class="notice">JavaScript is needed for shop search and filters. You can still <a href="./updates/">open TuxDeck's release page</a>, <a href="./diabetesguide-updates/">read about the DiabetesGuide demo</a> or <a href="./diabetesguide/">try DiabetesGuide</a>.</div></noscript>
+        <noscript><div class="notice">JavaScript is needed for shop search and filters. You can still <a href="./lifepilot-updates/">read about LifePilot Beta</a>, <a href="./lifepilot/">open LifePilot</a>, <a href="./updates/">open TuxDeck's release page</a>, or <a href="./diabetesguide-updates/">read about the DiabetesGuide demo</a>.</div></noscript>
       </div>
     </section>
 
@@ -95,6 +96,7 @@
         <div class="eyebrow">Shopping questions</div>
         <h2>Before you download or buy.</h2>
         <div class="faq">
+          <details><summary>What is real in LifePilot Beta?</summary><p>Secure accounts, cloud sync, the planner, tasks, bills, document metadata, exports and local CSV subscription detection are working features. External bookings, merchant cancellations, bank/calendar/email connections and background routine runs are previews. Basic is free; Plus checkout is currently Stripe sandbox/testing only, with no real charges.</p></details>
           <details><summary>Can this shop hold more than TuxDeck?</summary><p>Yes. It is a multi-product catalogue. Each finished app or upgrade can have its own category, price, images, description, release page, and download or purchase destination.</p></details>
           <details><summary>Where do card payments happen?</summary><p>Paid product buttons open that product's real itch.io page. itch.io provides checkout and paid-file delivery; this static catalogue never collects card details.</p></details>
           <details><summary>Are free downloads paid upgrades?</summary><p>No. Free products are labelled “Free” and download directly. Any paid product or upgrade is separately labelled with its own price and checkout link. Nothing here automatically charges you.</p></details>
