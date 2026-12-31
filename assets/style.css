@@ -138,6 +138,11 @@ details p { max-width: 70ch; padding: 0 0 var(--space-4); color: var(--muted); }
 .download-panel p { color: var(--muted); }
 .version-meta { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-block: var(--space-4); color: var(--accent); font-size: 0.82rem; }
 .checksum { margin-top: var(--space-5); overflow-wrap: anywhere; color: var(--muted); font-size: 0.78rem; }
+.launcher-hero { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); align-items: center; gap: var(--space-6); }
+.launcher-hero h1 { max-width: 12ch; }
+.launcher-shot { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--panel); box-shadow: 0 24px 70px oklch(0.08 0.02 165 / 0.45); }
+.launcher-shot img { width: 100%; height: auto; }
+.launcher-shot figcaption { padding: var(--space-3) var(--space-4); border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
 .changelog { display: grid; gap: var(--space-4); margin-top: var(--space-6); }
 .changelog article { padding: var(--space-5); border-left: 1px solid var(--accent); }
 .changelog h3 { margin-bottom: var(--space-2); }
@@ -154,7 +159,7 @@ details p { max-width: 70ch; padding: 0 0 var(--space-4); color: var(--muted); }
   .hero { min-height: auto; grid-template-columns: 1fr; padding-block: var(--space-7); }
   .hero h1 { font-size: clamp(3rem, 16vw, 5.4rem); }
   .phone { transform: none; }
-  .privacy-statement { grid-template-columns: 1fr; }
+  .privacy-statement, .launcher-hero { grid-template-columns: 1fr; }
   .release-band, .download-panel { grid-template-columns: 1fr; display: grid; }
   .release-band .button, .download-panel .button { width: 100%; }
 }

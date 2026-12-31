@@ -66,5 +66,28 @@
     "storeUrl": null,
     "tags": ["diabetes", "glucose", "meals", "recipes", "multilingual"],
     "featuredOrder": 3
+  },
+  {
+    "id": "unified-launcher",
+    "name": "Unified Launcher",
+    "kind": "Windows + WSL2 app launcher",
+    "category": "Productivity",
+    "platform": "Windows 11 · WSL2 optional",
+    "version": "Phase 4",
+    "availability": "free",
+    "price": 0,
+    "currency": "USD",
+    "priceLabel": "Free · Phase 4",
+    "summary": "Launch native Windows programs and Linux apps through WSL2 from one polished, private point-and-click dashboard.",
+    "image": "./assets/unified-launcher-main.png",
+    "imageAlt": "Unified Launcher Phase 4 main window with real Windows application icons and a Linux app badge",
+    "imageWidth": 1002,
+    "imageHeight": 679,
+    "imageClass": "product-art-wide",
+    "downloadUrl": "./downloads/Unified-Launcher-Phase4.zip",
+    "detailsUrl": "./unified-launcher/",
+    "storeUrl": null,
+    "tags": ["windows", "linux", "wsl2", "launcher", "privacy", "productivity"],
+    "featuredOrder": 4
   }
 ]
